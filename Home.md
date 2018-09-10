@@ -78,3 +78,5 @@ During compression, -s selects a block size of 200k, which limits memory use to 
 ![2](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/2.PNG)
 
 ![3](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/3.PNG)
+
+![4](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/4.PNG)
