@@ -74,3 +74,5 @@ Reduce memory usage, for compression, decompression and testing. Files are decom
 During compression, -s selects a block size of 200k, which limits memory use to around the same figure, at the expense of your compression ratio. In short, if your machine is low on memory (8 megabytes or less), use -s for everything. 
 
 ![1](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/1.PNG)
+
+![2](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/2.PNG)
