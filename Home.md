@@ -72,3 +72,5 @@ Keep (don't delete) input files during compression or decompression.
 Reduce memory usage, for compression, decompression and testing. Files are decompressed and tested using a modified algorithm which only requires 2.5 bytes per block byte. This means any file can be decompressed in 2300k of memory, albeit at about half the normal speed.
 
 During compression, -s selects a block size of 200k, which limits memory use to around the same figure, at the expense of your compression ratio. In short, if your machine is low on memory (8 megabytes or less), use -s for everything. 
+
+![1](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/1.PNG)
