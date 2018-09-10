@@ -74,16 +74,21 @@ Reduce memory usage, for compression, decompression and testing. Files are decom
 During compression, -s selects a block size of 200k, which limits memory use to around the same figure, at the expense of your compression ratio. In short, if your machine is low on memory (8 megabytes or less), use -s for everything. 
 
 ![1](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/1.PNG)
+
      This command compresses the files.
 
 ![2](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/2.PNG)
+
      This command forcely compresses the files.
 
 ![3](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/3.PNG)
+
      This command tests whether the file is compressable or not.
 
 ![4](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/4.PNG)
+
      This command overwrites the existing files.
 
 ![5](https://github.com/Amodh18/Unix-and-Shell-Programming-16CS33-/blob/master/5.PNG)
+
     This command help to store the file with minimum space in memory.
